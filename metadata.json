@@ -1,0 +1,5 @@
+{
+  "name": "Contact Cleaner Pro",
+  "description": "A sophisticated tool to upload CSV, XLSX, and TXT files, identify duplicate phone numbers, search through contacts, and export cleaned lists.",
+  "requestFramePermissions": []
+}
